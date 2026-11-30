@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="티센트의 주문, 배송, 교환 및 환불에 관한 자주 묻는 질문과 고객 문의 방법을 안내합니다.">
+    <title>고객문의 | TSCENT</title>
+    <link rel="stylesheet" href="../css/default.css">
+    <link rel="stylesheet" href="../font/css/pretendardvariable.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/faq.css">
+    <script src="js/faq.js" defer></script>
+</head>
+<body>
+<div id="wrap">
+    <header>
+        <div>
+            <a href="index.html" aria-label="티센트 메인으로 이동"><img src="img/logo.svg" alt="티센트 로고"></a>
+            <ul class="main-menu"><li>차·도구</li><ul class="sub-menu">
+                <li><a href="teaware.html">다도구</a></li><li><a href="tea.html">잎차</a></li><li><a href="gift.html">선물세트</a></li>
+            </ul></ul>
+            <ul class="main-menu"><li>문화·이해</li><ul class="sub-menu">
+                <li><a href="tea-course.html">티코스</a></li><li><a href="exhibition.html">전시</a></li><li><a href="class.html">강의</a></li><li><a href="experience.html">체험</a></li>
+            </ul></ul>
+            <ul class="main-menu"><li>About</li><ul class="sub-menu"><li><a href="about.html">회사 정보</a></li><li><a href="faq.html" aria-current="page">FAQ</a></li></ul></ul>
+            <ul class="main-menu"><li>Notice</li><ul class="sub-menu"><li><a href="notice.html">공지사항</a></li><li><a href="journal.html">Journal</a></li></ul></ul>
+        </div>
+        <div>
+            <button id="searchPanel" type="button" aria-expanded="false" aria-controls="search">검색</button>
+            <span><a href="#">로그인</a></span><span><a href="#">회원가입</a></span><span><a href="#">장바구니</a></span>
+            <img src="img/icon-menu.svg" alt="메뉴 열기" id="menuIcon">
+        </div>
+        <div id="search" style="display:none;">
+            <form action="#" role="search" name="form"><div>
+                <label class="sr-only" for="site-search">검색어</label>
+                <input type="search" id="site-search" name="search" placeholder="검색어를 입력해주세요.">
+                <button type="button" id="closeSearch">닫기</button>
+                <div><span>관심 키워드</span><span>아리산</span><span>월광백</span><span>보이차</span></div>
+            </div></form>
+        </div>
+    </header>
+
+    <div id="mobile-menu"><div>
+        <img src="img/icon-close.svg" id="closeMenu" alt="메뉴 닫기">
+        <ul class="main-menu"><li>차·도구</li><ul class="sub-menu"><li><a href="teaware.html">다도구</a></li><li><a href="tea.html">잎차</a></li><li><a href="gift.html">선물세트</a></li></ul></ul>
+        <ul class="main-menu"><li>문화·이해</li><ul class="sub-menu"><li><a href="tea-course.html">티코스</a></li><li><a href="exhibition.html">전시</a></li><li><a href="class.html">강의</a></li><li><a href="experience.html">체험</a></li></ul></ul>
+        <ul class="main-menu"><li>About</li><ul class="sub-menu"><li><a href="about.html">회사 정보</a></li><li><a href="faq.html" aria-current="page">FAQ</a></li></ul></ul>
+        <ul class="main-menu"><li>Notice</li><ul class="sub-menu"><li><a href="notice.html">공지사항</a></li><li><a href="journal.html">Journal</a></li></ul></ul>
+        <button id="mobile-searchPanel" type="button">검색</button><a href="about.html#contact">문의</a>
+    </div></div>
+
+    <main class="faq-page">
+        <section class="faq-intro">
+            <div class="section-inner">
+                <nav class="faq-breadcrumb" aria-label="브레드크럼">
+                    <a href="index.html">Home</a><span aria-hidden="true">/</span>
+                    <span>About</span><span aria-hidden="true">/</span>
+                    <span aria-current="page">고객문의</span>
+                </nav>
+                <div class="faq-heading">
+                    <span class="section-label">CUSTOMER CARE · 顧客相談</span>
+                    <h1>고객문의</h1>
+                    <p>티센트를 이용하며 궁금한 점이 있으신가요?<br>자주 묻는 질문을 확인하거나 편한 방법으로 문의해 주세요.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-content" id="faq-list">
+            <div class="section-inner">
+                <div class="faq-content-heading">
+                    <div><span class="section-label">01 / FREQUENTLY ASKED QUESTIONS</span><h2>자주 묻는 질문</h2></div>
+                    <p>궁금한 주제를 선택해<br>필요한 답변을 확인해 보세요.</p>
+                </div>
+
+                <div class="faq-tools">
+                    <div class="faq-categories" role="group" aria-label="질문 카테고리">
+                        <button class="faq-category is-active" type="button" data-filter="all" aria-pressed="true">전체</button>
+                        <button class="faq-category" type="button" data-filter="order" aria-pressed="false">주문·결제</button>
+                        <button class="faq-category" type="button" data-filter="delivery" aria-pressed="false">배송</button>
+                        <button class="faq-category" type="button" data-filter="return" aria-pressed="false">교환·환불</button>
+                        <button class="faq-category" type="button" data-filter="product" aria-pressed="false">상품</button>
+                    </div>
+                    <label class="faq-search">
+                        <span class="sr-only">질문 검색</span>
+                        <input type="search" id="faq-search" placeholder="궁금한 내용을 검색해 보세요.">
+                        <span aria-hidden="true">⌕</span>
+                    </label>
+                </div>
+
+                <div class="faq-questions" id="faq-questions">
+                    <article class="faq-question" data-category="order">
+                        <details>
+                            <summary><span class="faq-q-label">Q</span><span class="faq-question-title">주문 내용을 변경하거나 취소하고 싶어요.</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+                            <div class="faq-answer"><p>주문 변경 및 취소 가능 여부는 상품의 준비와 출고 진행 상태에 따라 달라질 수 있습니다. 주문 정보와 함께 티센트 고객센터로 문의해 주세요.</p><a href="mailto:tscent.tea@gmail.com?subject=%EC%A3%BC%EB%AC%B8%20%EB%B3%80%EA%B2%BD%20%EB%B0%8F%20%EC%B7%A8%EC%86%8C%20%EB%AC%B8%EC%9D%98">주문 관련 이메일 문의 ↗</a></div>
+                        </details>
+                    </article>
+                    <article class="faq-question" data-category="order">
+                        <details>
+                            <summary><span class="faq-q-label">Q</span><span class="faq-question-title">주문이나 결제 관련 문의는 어디로 하면 되나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+                            <div class="faq-answer"><p>주문자명과 주문번호, 문의 내용을 함께 준비해 이메일 또는 전화로 문의해 주세요. 주문 확인에 필요한 정보를 함께 전달하면 보다 정확한 안내를 받을 수 있습니다.</p><a href="mailto:tscent.tea@gmail.com">tscent.tea@gmail.com ↗</a></div>
+                        </details>
+                    </article>
+                    <article class="faq-question" data-category="delivery">
+                        <details>
+                            <summary><span class="faq-q-label">Q</span><span class="faq-question-title">배송 기간과 배송비는 어떻게 되나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+                            <div class="faq-answer"><p>배송 일정과 비용은 상품 및 배송 지역에 따라 달라질 수 있습니다. 공식 상품 안내에는 국내 배송비 5,000원, 제주 및 도서산간 지역 추가 배송비 3,000원의 안내 사례가 있으며, 출고·배송 일정은 상품 상세 페이지에서 주문 전 다시 확인해 주세요.</p><a href="https://tscent-tea.com/collections/all" target="_blank" rel="noopener noreferrer">공식 상품 페이지 확인 ↗</a></div>
+                        </details>
+                    </article>
+                    <article class="faq-question" data-category="delivery">
+                        <details>
+                            <summary><span class="faq-q-label">Q</span><span class="faq-question-title">해외 배송도 가능한가요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+                            <div class="faq-answer"><p>일부 상품 안내에는 일본, 미국, 캐나다 해외 배송 정보가 기재되어 있습니다. 상품별 배송 가능 국가와 배송비, 통관 비용이 다를 수 있으므로 구매 전 고객센터에 확인해 주세요. 해외 배송에 발생하는 관세 및 세금은 수취인 부담으로 안내되어 있습니다.</p><a href="mailto:tscent.tea@gmail.com?subject=%ED%95%B4%EC%99%B8%20%EB%B0%B0%EC%86%A1%20%EB%AC%B8%EC%9D%98">해외 배송 문의 ↗</a></div>
+                        </details>
+                    </article>
+                    <article class="faq-question" data-category="return">
+                        <details>
+                            <summary><span class="faq-q-label">Q</span><span class="faq-question-title">교환이나 반품은 언제까지 신청할 수 있나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+                            <div class="faq-answer"><p>공식 상품 안내에는 상품 수령 후 7일 이내 반품 요청이 가능하다고 기재되어 있습니다. 미사용 상태이며 수령 당시와 동일하게 태그와 원래 포장이 보존되어야 하는 등 조건이 있으므로, 반품 전 이메일로 먼저 문의해 주세요.</p><a href="mailto:tscent.tea@gmail.com?subject=%EA%B5%90%ED%99%98%20%EB%B0%8F%20%EB%B0%98%ED%92%88%20%EB%AC%B8%EC%9D%98">교환·반품 문의 ↗</a></div>
+                        </details>
+                    </article>
+                    <article class="faq-question" data-category="return">
+                        <details>
+                            <summary><span class="faq-q-label">Q</span><span class="faq-question-title">수공예 도자기나 유리 제품도 교환·환불이 가능한가요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+                            <div class="faq-answer"><p>수공예 제품은 주문 제작 및 한정 제작 특성으로 교환·환불이 제한될 수 있습니다. 수작업 도자기와 유리 제품은 형태, 크기, 색상에 차이가 있을 수 있으므로 상품별 교환·반품 조건을 구매 전에 확인해 주세요.</p><a href="https://tscent-tea.com/collections/all" target="_blank" rel="noopener noreferrer">상품별 안내 확인 ↗</a></div>
+                        </details>
+                    </article>
+                    <article class="faq-question" data-category="return">
+                        <details>
+                            <summary><span class="faq-q-label">Q</span><span class="faq-question-title">환불은 얼마나 걸리나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+                            <div class="faq-answer"><p>공식 상품 안내에는 반품 상품 확인 후 환불이 승인되면 10영업일 이내에 기존 결제 수단으로 환불 처리된다고 안내되어 있습니다. 카드사나 은행의 처리 일정에 따라 실제 반영 시점은 달라질 수 있습니다.</p><a href="mailto:tscent.tea@gmail.com?subject=%ED%99%98%EB%B6%88%20%EC%A7%84%ED%96%89%20%EB%AC%B8%EC%9D%98">환불 진행 문의 ↗</a></div>
+                        </details>
+                    </article>
+                    <article class="faq-question" data-category="product">
+                        <details>
+                            <summary><span class="faq-q-label">Q</span><span class="faq-question-title">수작업 제품은 사진과 실제 상품이 다를 수 있나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+                            <div class="faq-answer"><p>수작업으로 제작되는 도자기와 유리 제품은 제작 과정과 재료의 특성에 따라 형태, 크기, 색상, 표면의 표현에 차이가 생길 수 있습니다. 이는 상품마다 고유한 특성일 수 있으므로 상세 설명을 함께 확인해 주세요.</p><a href="https://tscent-tea.com/collections/all" target="_blank" rel="noopener noreferrer">상품 둘러보기 ↗</a></div>
+                        </details>
+                    </article>
+                    <p class="faq-no-result" id="faq-no-result" hidden>검색 결과가 없습니다. 다른 검색어를 입력하거나 고객센터로 문의해 주세요.</p>
+                </div>
+                <p class="faq-source-note">안내 내용은 티센트 공식 상품 페이지와 연락처 안내를 참고해 구성했습니다. 상품별 정책이 다를 수 있으므로 실제 주문 전 해당 상품의 최신 안내를 확인해 주세요.</p>
+            </div>
+        </section>
+
+        <section class="faq-contact">
+            <div class="section-inner">
+                <div class="faq-contact-copy">
+                    <span class="section-label">02 / CONTACT US</span>
+                    <h2>더 궁금한 점이 있으신가요?</h2>
+                    <p>찾으시는 답변이 없다면 티센트 고객센터로 문의해 주세요.<br>문의 내용을 확인한 뒤 안내해 드립니다.</p>
+                </div>
+                <div class="faq-contact-methods">
+                    <a class="faq-contact-card" href="tel:02-6053-1570">
+                        <span class="faq-contact-label">PHONE</span><strong>02-6053-1570</strong><span>전화 문의 ↗</span>
+                    </a>
+                    <a class="faq-contact-card" href="mailto:tscent.tea@gmail.com">
+                        <span class="faq-contact-label">E-MAIL</span><strong>tscent.tea@gmail.com</strong><span>이메일 문의 ↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand"><img src="img/logo.svg" alt="티센트"><p>차 한 잔에 깃든 일상의 여백.</p></div>
+                <address class="footer-contact"><p>회사 티하우스 하다 睱茶</p><p>서울특별시 강남구 선릉로146길 54, 1층</p><p><a href="tel:02-6053-1570">02-6053-1570</a> · <a href="mailto:tscent.tea@gmail.com">tscent.tea@gmail.com</a></p></address>
+                <nav class="footer-nav" aria-label="티센트 주요 정보"><ul><li><a href="about.html">About</a></li><li><a href="notice.html">공지사항</a></li><li><a href="#">이용약관</a></li></ul></nav>
+                <nav class="footer-nav" aria-label="티센트 기타 정보"><ul><li><a href="journal.html">Journal</a></li><li><a href="faq.html">FAQ</a></li><li><a href="#">개인정보처리방침</a></li></ul></nav>
+            </div>
+            <div class="footer-line" aria-hidden="true"></div>
+            <p class="copyright">© 2025 tscent. UI prototype. | 이 사이트는 개인 포트폴리오 용도로 제작되었습니다.</p>
+        </div>
+    </footer>
+</div>
+<script src="js/menu.js"></script>
+</body>
+</html>

@@ -190,7 +190,16 @@ product_name.forEach((name) => {
     name.innerText = products[productNo].name;
 });
 
+function formattedPrice(price) {
+    const newPrice = price.toLocaleString("ko-KR", {
+        style: "currency",
+        currency: "KRW"
+    });
+    
+    return newPrice;
+}
+
 product_hanja.innerText = products[productNo].hanja_name;
-product_price.innerText = '₩'+products[productNo].price;
+product_price.innerText = formattedPrice(Number(products[productNo].price));
 product_intro.innerText = products[productNo].description;
 product_series.innerText = products[productNo].series;

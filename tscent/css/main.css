@@ -128,7 +128,7 @@ header .main-menu, #mobile-menu .main-menu {
     justify-content: space-between;
 }
 
-.cart > div > div > span {
+.cart > div > div > button {
     line-height: 1.2;
     border-bottom: 1px solid var(--color-gray-600);
 }

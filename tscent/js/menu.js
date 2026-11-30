@@ -47,5 +47,6 @@ function cart() {
 }
 
 function closeCart() {
+    menu.classList.remove('isOpen');
     cartMenu.classList.remove('is-open');
 }

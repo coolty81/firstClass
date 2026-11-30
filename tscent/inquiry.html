@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="티센트의 자주 묻는 질문과 고객 문의 방법을 안내합니다.">
+    <title>고객문의 | TSCENT</title>
+    <link rel="stylesheet" href="../css/default.css">
+    <link rel="stylesheet" href="../font/css/pretendardvariable.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/inquiry.css">
+    <script src="js/inquiry.js" defer></script>
+</head>
+<body>
+<div id="wrap">
+    <header>
+        <div>
+            <a href="index.html" aria-label="티센트 메인으로 이동"><img src="img/logo.svg" alt="티센트 로고"></a>
+            <ul class="main-menu"><li>차·도구</li><ul class="sub-menu">
+                <li><a href="teaware.html">다도구</a></li><li><a href="tea.html">잎차</a></li><li><a href="gift.html">선물세트</a></li>
+            </ul></ul>
+            <ul class="main-menu"><li>문화·이해</li><ul class="sub-menu">
+                <li><a href="tea-course.html">티코스</a></li><li><a href="exhibition.html">전시</a></li><li><a href="class.html">강의</a></li><li><a href="experience.html">체험</a></li>
+            </ul></ul>
+            <ul class="main-menu"><li>About</li><ul class="sub-menu"><li><a href="about.html">회사 정보</a></li><li><a href="inquiry.html" aria-current="page">고객문의</a></li></ul></ul>
+            <ul class="main-menu"><li>Notice</li><ul class="sub-menu"><li><a href="notice.html">공지사항</a></li><li><a href="journal.html">Journal</a></li></ul></ul>
+        </div>
+        <div>
+            <button id="searchPanel" type="button" aria-expanded="false" aria-controls="search">검색</button>
+            <span><a href="#">로그인</a></span><span><a href="#">회원가입</a></span><span><a href="#">장바구니</a></span>
+            <img src="img/icon-menu.svg" alt="메뉴 열기" id="menuIcon">
+        </div>
+        <div id="search" style="display:none;">
+            <form action="#" role="search" name="form"><div>
+                <label class="sr-only" for="site-search">검색어</label>
+                <input type="search" id="site-search" name="search" placeholder="검색어를 입력해주세요.">
+                <button type="button" id="closeSearch">닫기</button>
+                <div><span>관심 키워드</span><span>아리산</span><span>월광백</span><span>보이차</span></div>
+            </div></form>
+        </div>
+    </header>
+
+    <div id="mobile-menu"><div>
+        <img src="img/icon-close.svg" id="closeMenu" alt="메뉴 닫기">
+        <ul class="main-menu"><li>차·도구</li><ul class="sub-menu"><li><a href="teaware.html">다도구</a></li><li><a href="tea.html">잎차</a></li><li><a href="gift.html">선물세트</a></li></ul></ul>
+        <ul class="main-menu"><li>문화·이해</li><ul class="sub-menu"><li><a href="tea-course.html">티코스</a></li><li><a href="exhibition.html">전시</a></li><li><a href="class.html">강의</a></li><li><a href="experience.html">체험</a></li></ul></ul>
+        <ul class="main-menu"><li>About</li><ul class="sub-menu"><li><a href="about.html">회사 정보</a></li><li><a href="inquiry.html" aria-current="page">고객문의</a></li></ul></ul>
+        <ul class="main-menu"><li>Notice</li><ul class="sub-menu"><li><a href="notice.html">공지사항</a></li><li><a href="journal.html">Journal</a></li></ul></ul>
+        <button id="mobile-searchPanel" type="button">검색</button><a href="inquiry.html">고객문의</a>
+    </div></div>
+
+    <main class="inquiry-page">
+        <section class="inquiry-intro">
+            <div class="section-inner">
+                <nav class="inquiry-breadcrumb" aria-label="브레드크럼">
+                    <a href="index.html">Home</a><span aria-hidden="true">/</span>
+                    <span>About</span><span aria-hidden="true">/</span>
+                    <span aria-current="page">고객문의</span>
+                </nav>
+                <div class="inquiry-heading">
+                    <span class="section-label">CUSTOMER CARE · 顧客相談</span>
+                    <h1>고객문의</h1>
+                    <p>티센트 이용 중 궁금한 점이 있으신가요?<br>자주 묻는 질문을 확인하거나 편한 방법으로 문의해 주세요.</p>
+                </div>
+                <div class="inquiry-contact-grid">
+                    <article class="inquiry-contact-card">
+                        <span class="inquiry-contact-number">01 / PHONE</span>
+                        <h2>전화 문의</h2>
+                        <p>상담이 필요한 내용을 전화로 문의해 주세요.</p>
+                        <a href="tel:02-6053-1570">02-6053-1570 <span aria-hidden="true">↗</span></a>
+                    </article>
+                    <article class="inquiry-contact-card">
+                        <span class="inquiry-contact-number">02 / E-MAIL</span>
+                        <h2>이메일 문의</h2>
+                        <p>문의 내용을 정리해 이메일을 보내실 수 있습니다.</p>
+                        <a href="mailto:tscent.tea@gmail.com?subject=%5BTSCENT%5D%20%EA%B3%A0%EA%B0%9D%EB%AC%B8%EC%9D%98">tscent.tea@gmail.com <span aria-hidden="true">↗</span></a>
+                    </article>
+                    <article class="inquiry-contact-card">
+                        <span class="inquiry-contact-number">03 / FAQ</span>
+                        <h2>자주 묻는 질문</h2>
+                        <p>주문, 배송, 상품 관련 안내를 먼저 확인해 보세요.</p>
+                        <a href="#faq">FAQ 살펴보기 <span aria-hidden="true">↓</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="inquiry-faq-section" id="faq">
+            <div class="section-inner">
+                <div class="inquiry-faq-heading">
+                    <div><span class="section-label">01 / FREQUENTLY ASKED QUESTIONS</span><h2>자주 묻는 질문</h2></div>
+                    <p>찾으시는 답변이 없다면<br>고객센터로 문의해 주세요.</p>
+                </div>
+                <div class="inquiry-faq-tools">
+                    <label class="inquiry-faq-search">
+                        <span class="sr-only">질문 검색</span>
+                        <icon aria-hidden="true">⌕</icon>
+                        <input type="search" id="faqSearch" placeholder="궁금한 내용을 검색해 보세요.">
+                    </label>
+                    <div class="inquiry-faq-filters" role="group" aria-label="질문 분류">
+                        <button type="button" class="is-active" data-filter="all" aria-pressed="true">전체</button>
+                        <button type="button" data-filter="order" aria-pressed="false">주문·결제</button>
+                        <button type="button" data-filter="delivery" aria-pressed="false">배송</button>
+                        <button type="button" data-filter="return" aria-pressed="false">교환·반품</button>
+                        <button type="button" data-filter="product" aria-pressed="false">상품·이용</button>
+                        <button type="button" data-filter="program" aria-pressed="false">프로그램</button>
+                    </div>
+                </div>
+
+                <div class="inquiry-faq-list" id="faqList">
+                    <details class="inquiry-faq-item" data-category="order">
+                        <summary><span class="inquiry-faq-category">주문·결제</span><span class="inquiry-faq-question">주문 내역은 어디에서 확인할 수 있나요?</span><span class="inquiry-faq-toggle" aria-hidden="true">+</span></summary>
+                        <div class="inquiry-faq-answer"><p>주문하신 계정의 주문 내역 또는 주문 완료 시 받은 안내를 확인해 주세요. 비회원 주문이나 주문 내역 확인에 어려움이 있다면 주문자 정보와 주문 시점을 정리해 고객센터로 문의해 주세요.</p></div>
+                    </details>
+                    <details class="inquiry-faq-item" data-category="order">
+                        <summary><span class="inquiry-faq-category">주문·결제</span><span class="inquiry-faq-question">주문 내용을 변경하거나 취소하고 싶어요.</span><span class="inquiry-faq-toggle" aria-hidden="true">+</span></summary>
+                        <div class="inquiry-faq-answer"><p>주문 처리 및 출고 단계에 따라 변경이나 취소 가능 여부가 달라질 수 있습니다. 주문번호와 변경할 내용을 준비해 고객센터로 빠르게 문의해 주세요.</p></div>
+                    </details>
+                    <details class="inquiry-faq-item" data-category="delivery">
+                        <summary><span class="inquiry-faq-category">배송</span><span class="inquiry-faq-question">배송 일정과 배송 상태는 어디에서 확인하나요?</span><span class="inquiry-faq-toggle" aria-hidden="true">+</span></summary>
+                        <div class="inquiry-faq-answer"><p>상품별 출고 일정과 배송 상황은 주문 내역 및 배송 안내를 통해 확인해 주세요. 상품에 따라 준비 기간이 다를 수 있으므로 정확한 일정은 해당 상품 안내를 확인하거나 고객센터로 문의해 주세요.</p></div>
+                    </details>
+                    <details class="inquiry-faq-item" data-category="delivery">
+                        <summary><span class="inquiry-faq-category">배송</span><span class="inquiry-faq-question">배송지를 변경할 수 있나요?</span><span class="inquiry-faq-toggle" aria-hidden="true">+</span></summary>
+                        <div class="inquiry-faq-answer"><p>상품이 출고되었는지에 따라 변경 가능 여부가 달라집니다. 배송지 변경이 필요하다면 주문번호와 변경할 주소를 준비해 고객센터로 문의해 주세요.</p></div>
+                    </details>
+                    <details class="inquiry-faq-item" data-category="return">
+                        <summary><span class="inquiry-faq-category">교환·반품</span><span class="inquiry-faq-question">교환이나 반품을 신청하려면 어떻게 해야 하나요?</span><span class="inquiry-faq-toggle" aria-hidden="true">+</span></summary>
+                        <div class="inquiry-faq-answer"><p>상품의 종류와 상태, 신청 시점에 따라 적용 기준이 다를 수 있습니다. 임의로 상품을 보내기 전에 공식 교환·반품 안내를 확인하고 고객센터에 먼저 문의해 주세요.</p></div>
+                    </details>
+                    <details class="inquiry-faq-item" data-category="return">
+                        <summary><span class="inquiry-faq-category">교환·반품</span><span class="inquiry-faq-question">받은 상품에 문제가 있거나 주문한 상품과 달라요.</span><span class="inquiry-faq-toggle" aria-hidden="true">+</span></summary>
+                        <div class="inquiry-faq-answer"><p>주문번호와 상품명, 확인하신 문제 내용을 정리해 고객센터로 연락해 주세요. 상품 상태를 확인할 수 있는 사진이 있다면 이메일 문의에 함께 첨부해 주시면 안내에 도움이 됩니다.</p></div>
+                    </details>
+                    <details class="inquiry-faq-item" data-category="product">
+                        <summary><span class="inquiry-faq-category">상품·이용</span><span class="inquiry-faq-question">차와 다도구의 보관 및 관리 방법이 궁금해요.</span><span class="inquiry-faq-toggle" aria-hidden="true">+</span></summary>
+                        <div class="inquiry-faq-answer"><p>차의 종류와 다도구의 소재에 따라 적절한 보관 및 관리 방법이 다릅니다. 먼저 각 상품의 상세 안내를 확인해 주세요. 별도 안내가 필요하다면 상품명을 알려 고객센터로 문의해 주세요.</p></div>
+                    </details>
+                    <details class="inquiry-faq-item" data-category="program">
+                        <summary><span class="inquiry-faq-category">프로그램</span><span class="inquiry-faq-question">티코스·강의·체험 프로그램은 어디에서 신청하나요?</span><span class="inquiry-faq-toggle" aria-hidden="true">+</span></summary>
+                        <div class="inquiry-faq-answer"><p>프로그램별 모집 일정과 신청 방법은 각 프로그램 안내 페이지에서 확인해 주세요. 현재 모집 여부와 참여 조건은 프로그램마다 다를 수 있습니다.</p><p><a href="tea-course.html">티코스</a> · <a href="class.html">강의</a> · <a href="experience.html">체험</a></p></div>
+                    </details>
+                    <div class="inquiry-faq-empty" id="faqEmpty" hidden>검색 결과가 없습니다. 다른 검색어로 다시 찾아보세요.</div>
+                </div>
+                <p class="inquiry-policy-note">안내된 답변은 일반적인 문의를 돕기 위한 요약입니다. 실제 주문·배송·교환·반품 조건은 상품별 안내와 티센트 공식 정책을 우선 확인해 주세요.</p>
+                <div class="inquiry-official-link"><a class="text-link" href="https://tscent-tea.com/blogs/faq" target="_blank" rel="noopener noreferrer">티센트 공식 FAQ 확인하기 <span aria-hidden="true">↗</span></a></div>
+            </div>
+        </section>
+
+        <section class="inquiry-bottom">
+            <div class="section-inner">
+                <div class="inquiry-bottom-copy">
+                    <span class="section-label">02 / CONTACT TSCENT</span>
+                    <h2>더 궁금한 점이 있으신가요?</h2>
+                    <p>자주 묻는 질문에서 답을 찾지 못했다면 티센트로 문의해 주세요.</p>
+                </div>
+                <div class="inquiry-bottom-actions">
+                    <a href="tel:02-6053-1570" class="outline-btn">전화 문의 <span aria-hidden="true">↗</span></a>
+                    <a href="mailto:tscent.tea@gmail.com?subject=%5BTSCENT%5D%20%EA%B3%A0%EA%B0%9D%EB%AC%B8%EC%9D%98" class="solid-btn">이메일 문의 <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand"><img src="img/logo.svg" alt="티센트"><p>차 한 잔에 깃든 일상의 여백.</p></div>
+                <address class="footer-contact"><p>회사 티하우스 하다 睱茶</p><p>서울특별시 강남구 선릉로146길 54, 1층</p><p><a href="tel:02-6053-1570">02-6053-1570</a> · <a href="mailto:tscent.tea@gmail.com">tscent.tea@gmail.com</a></p></address>
+                <nav class="footer-nav" aria-label="티센트 주요 정보"><ul><li><a href="about.html">About</a></li><li><a href="notice.html">공지사항</a></li><li><a href="#">이용약관</a></li></ul></nav>
+                <nav class="footer-nav" aria-label="티센트 기타 정보"><ul><li><a href="journal.html">Journal</a></li><li><a href="inquiry.html">고객문의</a></li><li><a href="#">개인정보처리방침</a></li></ul></nav>
+            </div>
+            <div class="footer-line" aria-hidden="true"></div>
+            <p class="copyright">© 2025 tscent. UI prototype. | 이 사이트는 개인 포트폴리오 용도로 제작되었습니다.</p>
+        </div>
+    </footer>
+</div>
+<script src="js/menu.js"></script>
+</body>
+</html>

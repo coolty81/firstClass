@@ -169,7 +169,7 @@
     color: var(--text-secondary);
 }
 
-.hada-info a {
+.hada-info p.info {
     width: fit-content;
     color: var(--text-primary);
     border-bottom: 1px solid var(--text-primary);

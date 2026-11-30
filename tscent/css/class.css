@@ -22,7 +22,7 @@
 .current-class-head, .past-class-head { align-items:flex-end; }
 .current-class-head h2, .past-class-head h2 { margin-top:18px; color:var(--text-primary); font-size:clamp(2.5rem,3.8vw,3.5rem); font-weight:500; line-height:1.15; letter-spacing:-.04em; }
 .current-class-head > p, .past-class-head > p { color:var(--text-secondary); font-size:1rem; line-height:1.65; text-align:right; }
-.current-class-list { display:flex; flex-direction:column; gap:60px; }
+.current-class-list { display:flex; flex-direction:column; gap:60px; margin-top:60px; }
 .current-class-panel { display:grid; grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); gap:64px; align-items:center; /* margin-top:60px; */ padding:54px; background:var(--surface-subtle); border-radius:10px; }
 .current-class-panel .current-class-image { background-image:url("../img/class/web_2.webp"); background-size:cover; background-position:center; }
 .current-class-panel+.current-class-panel .current-class-image { background-image:url("../img/class/web_544ed4af-1239-40eb-8e05-94f299327d5d.webp"); background-size:cover; background-position:center; }

@@ -370,7 +370,7 @@ main #mobile-menu.isOpen, header+#mobile-menu.isOpen, header+#mobile-menu.is-ope
         padding: 0 50px;
     }
 
-    header .main-menu, #searchPanel, header > div > span {
+    header .main-menu, #searchPanel, header > div > span, header > div > button {
         display: none;
     }
 

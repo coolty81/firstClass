@@ -178,5 +178,5 @@ product_name.forEach((name) => {
 });
 
 product_hanja.innerText = products[productNo].hanja_name;
-product_price.innerText = '\'+products[productNo].price;
-product_intro.innerText = '\'+products[productNo].description;
+product_price.innerText = '\\'+products[productNo].price;
+product_intro.innerText = '\\'+products[productNo].description;

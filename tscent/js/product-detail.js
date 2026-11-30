@@ -155,6 +155,11 @@ const products = {
     }
 }
 
-document.querySelectorAll('.product-name').innerText = products[Number(new URLSearchParams(location.search).get('no'))].name;
+const product_name = document.querySelectorAll('.product-name');
+
+product_name.forEach((name) => {
+    name.innerText = products[Number(new URLSearchParams(location.search).get('no'))].name;
+});
+
 
 console.log(new URLSearchParams(location.search).get('no'), products[Number(new URLSearchParams(location.search).get('no'))].name);

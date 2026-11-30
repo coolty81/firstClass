@@ -2,6 +2,7 @@ const searchPanel = document.querySelector('#search');
 const searchToggle = document.querySelector('#searchPanel');
 const searchClose = document.querySelector('#closeSearch');
 const productSearch = document.querySelector('#product-search');
+const mobileSearchToggle = document.querySelector('#mobile-searchPanel');
 
 function toggleSearch(open) {
     if (!searchPanel) return;
@@ -12,6 +13,10 @@ function toggleSearch(open) {
 }
 searchToggle?.addEventListener('click', () => toggleSearch());
 searchClose?.addEventListener('click', () => toggleSearch(false));
+mobileSearchToggle?.addEventListener('click', () => {
+    document.querySelector('#mobile-menu')?.classList.remove('isOpen');
+    toggleSearch(true);
+});
 document.addEventListener('keydown', event => {
     if (event.key === 'Escape') toggleSearch(false);
 });

@@ -15,7 +15,7 @@
 .signup-field input:focus { border-color:var(--accent-tea); box-shadow:0 0 0 2px rgba(107,122,90,.12); }
 .signup-field input[aria-invalid="true"] { border-color:var(--accent-warm); }
 .signup-id-row { display:grid; grid-template-columns:minmax(0,1fr) 104px; gap:8px; }
-.duplicate-check { min-height:50px; padding:0 10px; border:1px solid var(--accent-tea); background:var(--surface-default); color:var(--accent-tea); font:inherit; font-size:.85rem; cursor:pointer; transition:background .2s,color .2s; }
+.duplicate-check { min-height:50px; padding:0 10px; border:1px solid var(--accent-tea); background:var(--surface-default); color:var(--accent-tea); font:inherit; font-size:.85rem; cursor:pointer; transition:background .2s,color .2s; border-radius:10px; }
 .duplicate-check:hover { background:var(--accent-tea); color:var(--text-inverse); }
 .field-help { color:var(--text-secondary); font-size:.77rem; line-height:1.45; }
 .field-error { min-height:0; color:var(--accent-warm); font-size:.79rem; line-height:1.4; }

@@ -1,16 +1,16 @@
 /* TSCENT Sign-up page — shared account-page language and Design.md tokens. */
 .signup-body { min-height:100vh; background:var(--background-default); color:var(--text-primary); font-family:var(--font); }
 .signup-page { display:flex; min-height:100vh; flex-direction:column; align-items:center; justify-content:center; padding:52px 24px 32px; }
-.signup-logo { display:inline-flex; align-items:center; justify-content:center; margin-bottom:30px; }
+.signup-logo { display:inline-flex; align-items:center; justify-content:center; /* margin-bottom:30px; */ }
 .signup-logo img { display:block; width:156px; max-width:48vw; height:auto; }
-.signup-panel { width:min(100%,460px); padding:34px 46px 30px; border:1px solid var(--border-default); background:var(--surface-default); }
+.signup-panel { width:min(100%,460px); padding:34px 46px 30px; /* border:1px solid var(--border-default); background:var(--surface-default); */ }
 .signup-heading { text-align:center; }
 .signup-heading h1 { margin-top:12px; color:var(--text-primary); font-size:2.15rem; font-weight:500; line-height:1.2; letter-spacing:-.04em; }
 .signup-heading p { margin-top:11px; color:var(--text-secondary); font-size:.92rem; line-height:1.6; }
 .signup-form { display:flex; flex-direction:column; gap:19px; margin-top:29px; }
 .signup-field { display:flex; flex-direction:column; gap:8px; }
 .signup-field label { color:var(--text-primary); font-size:.9rem; font-weight:500; }
-.signup-field input { width:100%; min-width:0; min-height:50px; padding:0 14px; border:1px solid var(--border-default); border-radius:0; outline:none; background:var(--surface-default); color:var(--text-primary); font:inherit; font-size:.93rem; transition:border-color .2s,box-shadow .2s; }
+.signup-field input { width:100%; min-width:0; min-height:50px; padding:0 14px; border:1px solid var(--border-default); border-radius:0; outline:none; background:var(--surface-default); color:var(--text-primary); font:inherit; font-size:.93rem; transition:border-color .2s,box-shadow .2s; border-radius:10px; }
 .signup-field input::placeholder { color:#999; }
 .signup-field input:focus { border-color:var(--accent-tea); box-shadow:0 0 0 2px rgba(107,122,90,.12); }
 .signup-field input[aria-invalid="true"] { border-color:var(--accent-warm); }
@@ -19,7 +19,7 @@
 .duplicate-check:hover { background:var(--accent-tea); color:var(--text-inverse); }
 .field-help { color:var(--text-secondary); font-size:.77rem; line-height:1.45; }
 .field-error { min-height:0; color:var(--accent-warm); font-size:.79rem; line-height:1.4; }
-.signup-submit { width:100%; min-height:53px; margin-top:2px; border:1px solid var(--action-primary); background:var(--action-primary); color:var(--text-inverse); font:inherit; font-size:1rem; font-weight:500; cursor:pointer; transition:background .2s,border-color .2s; }
+.signup-submit { width:100%; min-height:53px; margin-top:2px; border:1px solid var(--action-primary); background:var(--action-primary); color:var(--text-inverse); font:inherit; font-size:1rem; font-weight:500; cursor:pointer; transition:background .2s,border-color .2s; border-radius:10px; }
 .signup-submit:hover { border-color:var(--accent-tea); background:var(--accent-tea); }
 .signup-feedback { min-height:18px; margin-top:-10px; color:var(--text-secondary); font-size:.81rem; line-height:1.5; text-align:center; }
 .signup-login-link { margin-top:24px; color:var(--text-secondary); font-size:.85rem; text-align:center; }
@@ -30,7 +30,7 @@
 .signup-page button:focus-visible, .signup-page a:focus-visible { outline:2px solid var(--accent-tea); outline-offset:4px; }
 @media (max-width:640px) {
  .signup-page { justify-content:flex-start; padding:38px 20px 26px; }
- .signup-logo { margin-bottom:24px; }
+ /* .signup-logo { margin-bottom:24px; } */
  .signup-logo img { width:138px; }
  .signup-panel { padding:30px 22px 26px; }
  .signup-heading h1 { font-size:1.95rem; }

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="티센트 계정 로그인 화면입니다.">
+    <title>로그인 | TSCENT</title>
+    <link rel="stylesheet" href="../css/default.css">
+    <link rel="stylesheet" href="../font/css/pretendardvariable.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/login.css">
+    <script src="js/login.js" defer></script>
+</head>
+<body class="login-body">
+    <main class="login-page">
+        <a class="login-logo" href="index.html" aria-label="티센트 메인으로 이동">
+            <img src="img/logo.svg" alt="TSCENT 티센트">
+        </a>
+
+        <section class="login-panel" aria-labelledby="login-title">
+            <div class="login-heading">
+                <span class="section-label">WELCOME TO TSCENT</span>
+                <h1 id="login-title">로그인</h1>
+                <p>티센트와 함께하는 차분한 일상을 이어가세요.</p>
+            </div>
+
+            <form class="login-form" id="loginForm" novalidate>
+                <div class="login-field">
+                    <label for="loginId">아이디</label>
+                    <input type="text" id="loginId" name="username" placeholder="아이디를 입력해 주세요." autocomplete="username" required>
+                    <span class="field-error" id="idError"></span>
+                </div>
+                <div class="login-field">
+                    <label for="loginPassword">비밀번호</label>
+                    <input type="password" id="loginPassword" name="password" placeholder="비밀번호를 입력해 주세요." autocomplete="current-password" required>
+                    <span class="field-error" id="passwordError"></span>
+                </div>
+                <button class="login-submit" type="submit">로그인</button>
+                <p class="login-feedback" id="loginFeedback" role="status" aria-live="polite"></p>
+            </form>
+
+            <nav class="login-links" aria-label="계정 관련 메뉴">
+                <a href="#" data-prototype-link>아이디 찾기</a>
+                <span aria-hidden="true"></span>
+                <a href="#" data-prototype-link>비밀번호 찾기</a>
+                <span aria-hidden="true"></span>
+                <a href="#" data-prototype-link>회원가입</a>
+            </nav>
+        </section>
+
+        <a class="login-home-link" href="index.html">티센트 메인으로 돌아가기 <span aria-hidden="true">↗</span></a>
+        <p class="login-footnote">TSCENT · 차 한 잔에 깃든 일상의 여백</p>
+    </main>
+</body>
+</html>

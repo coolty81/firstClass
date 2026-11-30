@@ -35,3 +35,13 @@ mo_mainmenu.forEach((menu) => {
         }
     });
 });
+
+const cartMenu = document.querySelector('.cart');
+function cart() {
+    if(!cartMenu.className.includes('is-open')) {
+        cartMenu.classList.add('is-open');
+    }
+    else {
+        cartMenu.classList.remove('is-open');
+    }
+}

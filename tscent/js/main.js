@@ -87,7 +87,7 @@ function changeTab(tabNo) {
         h3.innerText = '선물세트 · 膳物';
         p.innerText = '차와 다도구를 정성스럽게 구성한 선물 세트입니다.\n일상 속 차의 시간을 다른 사람과 나누는 방법을 제안합니다.';
         a.innerText = '선물세트 모두 보기 ↗';
-        a.href = '#';
+        a.href = 'gift.html';
     }
 }
 

@@ -39,7 +39,7 @@
 .faq-contact-copy h2 { margin-top:20px; color:var(--text-primary); font-size:clamp(2.2rem,3.2vw,3rem); font-weight:500; line-height:1.2; letter-spacing:-.04em; }
 .faq-contact-copy p { margin-top:20px; color:var(--text-secondary); font-size:1rem; line-height:1.8; }
 .faq-contact-methods { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
-.faq-contact-card { display:flex; min-height:160px; flex-direction:column; align-items:flex-start; justify-content:space-between; padding:24px; border:1px solid var(--border-default); background:var(--surface-default); color:var(--text-primary); text-decoration:none; transition:border-color .2s,transform .2s; }
+.faq-contact-card { display:flex; height:120px; flex-direction:column; align-items:flex-start; justify-content:space-between; padding:24px; border:1px solid var(--border-default); background:var(--surface-default); color:var(--text-primary); text-decoration:none; transition:border-color .2s,transform .2s; }
 .faq-contact-card:hover { transform:translateY(-3px); border-color:var(--accent-tea); }
 .faq-contact-label { color:var(--text-secondary); font-size:.75rem; letter-spacing:.1em; }
 .faq-contact-card strong { font-size:clamp(1rem,1.4vw,1.2rem); font-weight:500; }

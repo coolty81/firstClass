@@ -114,6 +114,12 @@ header .main-menu, #mobile-menu .main-menu {
     z-index: 11;
     padding: 36px;
     border: 1px solid var(--color-gray-300);
+    transform: translateX(100%);
+    transition: 1s;
+}
+
+.cart.is-open {
+    transform: translateX(0%);
 }
 
 .cart > div {

@@ -83,7 +83,7 @@ const cartMenu = document.querySelector('.cart');
 function cart() {
     if(!cartMenu.className.includes('is-open')) {
         cartMenu.classList.add('is-open');
-        menu.classList.remove('isOpen');
+        menu.classList.remove('is-open');
     }
     else {
         cartMenu.classList.remove('is-open');

@@ -138,7 +138,6 @@
 .tea-series-tabs {
     display: flex;
     gap: 30px;
-    margin-top: 54px;
     padding-bottom: 20px;
     border-bottom: 1px solid var(--border-default);
 }
@@ -165,8 +164,14 @@
     background: var(--accent-tea);
 }
 
+.tea-series-list {
+   margin-top: 54px;
+   display: flex;
+   flex-direction: column;
+   gap: 80px;
+}
+
 .tea-series {
-    padding-top: 80px;
     scroll-margin-top: 110px;
 }
 
@@ -175,7 +180,7 @@
     align-items: flex-end;
     justify-content: space-between;
     gap: 40px;
-    padding-bottom: 30px;
+    margin-bottom: 30px;
     border-bottom: 1px solid var(--border-default);
 }
 

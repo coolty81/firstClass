@@ -78,3 +78,18 @@ mo_mainmenu.forEach((menu) => {
         }
     });
 });
+
+const cartMenu = document.querySelector('.cart');
+function cart() {
+    if(!cartMenu.className.includes('is-open')) {
+        cartMenu.classList.add('is-open');
+        menu.classList.remove('isOpen');
+    }
+    else {
+        cartMenu.classList.remove('is-open');
+    }
+}
+
+function closeCart() {
+    cartMenu.classList.remove('is-open');
+}

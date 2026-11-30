@@ -61,7 +61,7 @@
                 <!-- <span><a href="about.html#contact">문의</a></span> -->
                 <span><a href="#">로그인</a></span>
                 <span><a href="#">회원가입</a></span>
-                <span><a href="#">장바구니</a></span>
+                <button onclick="cart()">장바구니</button>
                 <a class="mobile-menu-open" href="#mobile-menu" id="openMenu" aria-label="메뉴 열기" aria-expanded="false">
                     <img src="img/icon-menu.svg" alt="">
                 </a>
@@ -117,16 +117,27 @@
                         <li>Notice</li>
                         <ul class="sub-menu">
                             <li><a href="notice.html">공지사항</a></li>
-                            <li><a href="#">Journal</a></li>
+                            <li><a href="journal.html">Journal</a></li>
                         </ul>
                     </ul>
                     <span><button type="button" id="mobile-showPanel" aria-expanded="false" aria-controls="search">검색</button></span>
                     <!-- <a href="about.html#contact">문의</a> -->
+                    <button onclick="cart()">장바구니</button>
                 </nav>
             </div>
         </div>
 
         <main id="about-main">
+            <div class="cart">
+                <div>
+                    <div>
+                        <h3>장바구니</h3>
+                        <button onclick="closeCart()">닫기</button>
+                    </div>
+                    <span>장바구니가 비어 있습니다.</span>
+                    <button onclick="closeCart()">쇼핑 계속하기</button>
+                </div>
+            </div>
             <section class="about-intro">
                 <div class="section-inner">
                     <nav class="breadcrumb" aria-label="브레드크럼">

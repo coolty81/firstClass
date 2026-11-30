@@ -40,6 +40,7 @@ const cartMenu = document.querySelector('.cart');
 function cart() {
     if(!cartMenu.className.includes('is-open')) {
         cartMenu.classList.add('is-open');
+        menu.classList.remove('isOpen');
     }
     else {
         cartMenu.classList.remove('is-open');
@@ -47,6 +48,5 @@ function cart() {
 }
 
 function closeCart() {
-    menu.classList.remove('isOpen');
     cartMenu.classList.remove('is-open');
 }

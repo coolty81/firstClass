@@ -169,6 +169,8 @@ const products = {
 
 const product_name = document.querySelectorAll('.product-name');
 const product_hanja = document.querySelector('.product-hanja');
+const product_price = document.querySelector('.product-price');
+const product_intro = document.querySelector('.product-intro');
 const productNo = Number(new URLSearchParams(location.search).get('no'));
 
 product_name.forEach((name) => {
@@ -176,3 +178,5 @@ product_name.forEach((name) => {
 });
 
 product_hanja.innerText = products[productNo].hanja_name;
+product_price.innerText = '\'+products[productNo].price;
+product_intro.innerText = '\'+products[productNo].description;

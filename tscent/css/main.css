@@ -107,7 +107,7 @@ header .main-menu, #mobile-menu .main-menu {
 .cart {
     position: fixed;
     right: 0;
-    width: 85vw;
+    width: 50vw;
     height: 100vh;
     background-color: var(--color-white);
     top: 0;
@@ -400,6 +400,10 @@ main #mobile-menu.isOpen, header+#mobile-menu.isOpen, header+#mobile-menu.is-ope
     #closeSearch {
         top: 64px;
         right: 20px;
+    }
+
+    .cart {
+        width: 90vw;
     }
 }
 

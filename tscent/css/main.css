@@ -60,7 +60,7 @@ header > div {
     align-items: center;
 }
 
-header > div+div > span, #searchPanel {
+header > div+div > *, #searchPanel {
     color: var(--text-secondary);
 }
 

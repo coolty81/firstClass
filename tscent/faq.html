@@ -27,7 +27,7 @@
         </div>
         <div>
             <button id="searchPanel" type="button" aria-expanded="false" aria-controls="search">검색</button>
-            <span><a href="#">로그인</a></span><span><a href="#">회원가입</a></span><span><a href="#">장바구니</a></span>
+            <span><a href="#">로그인</a></span><span><a href="#">회원가입</a></span><button onclick="cart()">장바구니</button>
             <img src="img/icon-menu.svg" alt="메뉴 열기" id="menuIcon">
         </div>
         <div id="search" style="display:none;">
@@ -46,10 +46,20 @@
         <ul class="main-menu"><li>문화·이해</li><ul class="sub-menu"><li><a href="tea-course.html">티코스</a></li><li><a href="exhibition.html">전시</a></li><li><a href="class.html">강의</a></li><li><a href="experience.html">체험</a></li></ul></ul>
         <ul class="main-menu"><li>About</li><ul class="sub-menu"><li><a href="about.html">회사 정보</a></li><li><a href="faq.html" aria-current="page">FAQ</a></li></ul></ul>
         <ul class="main-menu"><li>Notice</li><ul class="sub-menu"><li><a href="notice.html">공지사항</a></li><li><a href="journal.html">Journal</a></li></ul></ul>
-        <button id="mobile-searchPanel" type="button">검색</button><a href="about.html#contact">문의</a>
+        <button id="mobile-searchPanel" type="button">검색</button><!-- <a href="about.html#contact">문의</a> --><button onclick="cart()">장바구니</button>
     </div></div>
 
     <main class="faq-page">
+        <div class="cart">
+            <div>
+                <div>
+                    <h3>장바구니</h3>
+                    <button onclick="closeCart()">닫기</button>
+                </div>
+                <span>장바구니가 비어 있습니다.</span>
+                <button onclick="closeCart()">쇼핑 계속하기</button>
+            </div>
+        </div>
         <section class="faq-intro">
             <div class="section-inner">
                 <nav class="faq-breadcrumb" aria-label="브레드크럼">
@@ -68,7 +78,7 @@
         <section class="faq-content" id="faq-list">
             <div class="section-inner">
                 <div class="faq-content-heading">
-                    <div><span class="section-label">01 / FREQUENTLY ASKED QUESTIONS</span><h2>자주 묻는 질문</h2></div>
+                    <div><span class="section-label">FREQUENTLY ASKED QUESTIONS</span><h2>자주 묻는 질문</h2></div>
                     <p>궁금한 주제를 선택해<br>필요한 답변을 확인해 보세요.</p>
                 </div>
 
@@ -91,49 +101,49 @@
                     <article class="faq-question" data-category="order">
                         <details>
                             <summary><span class="faq-q-label">Q</span><span class="faq-question-title">주문 내용을 변경하거나 취소하고 싶어요.</span><span class="faq-toggle" aria-hidden="true"></span></summary>
-                            <div class="faq-answer"><p>주문 변경 및 취소 가능 여부는 상품의 준비와 출고 진행 상태에 따라 달라질 수 있습니다. 주문 정보와 함께 티센트 고객센터로 문의해 주세요.</p><a href="mailto:tscent.tea@gmail.com?subject=%EC%A3%BC%EB%AC%B8%20%EB%B3%80%EA%B2%BD%20%EB%B0%8F%20%EC%B7%A8%EC%86%8C%20%EB%AC%B8%EC%9D%98">주문 관련 이메일 문의 ↗</a></div>
+                            <div class="faq-answer"><p>주문 변경 및 취소 가능 여부는 상품의 준비와 출고 진행 상태에 따라 달라질 수 있습니다. 주문 정보와 함께 티센트 고객센터로 문의해 주세요.</div>
                         </details>
                     </article>
                     <article class="faq-question" data-category="order">
                         <details>
                             <summary><span class="faq-q-label">Q</span><span class="faq-question-title">주문이나 결제 관련 문의는 어디로 하면 되나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
-                            <div class="faq-answer"><p>주문자명과 주문번호, 문의 내용을 함께 준비해 이메일 또는 전화로 문의해 주세요. 주문 확인에 필요한 정보를 함께 전달하면 보다 정확한 안내를 받을 수 있습니다.</p><a href="mailto:tscent.tea@gmail.com">tscent.tea@gmail.com ↗</a></div>
+                            <div class="faq-answer"><p>주문자명과 주문번호, 문의 내용을 함께 준비해 이메일 또는 전화로 문의해 주세요. 주문 확인에 필요한 정보를 함께 전달하면 보다 정확한 안내를 받을 수 있습니다.</p></div>
                         </details>
                     </article>
                     <article class="faq-question" data-category="delivery">
                         <details>
                             <summary><span class="faq-q-label">Q</span><span class="faq-question-title">배송 기간과 배송비는 어떻게 되나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
-                            <div class="faq-answer"><p>배송 일정과 비용은 상품 및 배송 지역에 따라 달라질 수 있습니다. 공식 상품 안내에는 국내 배송비 5,000원, 제주 및 도서산간 지역 추가 배송비 3,000원의 안내 사례가 있으며, 출고·배송 일정은 상품 상세 페이지에서 주문 전 다시 확인해 주세요.</p><a href="https://tscent-tea.com/collections/all" target="_blank" rel="noopener noreferrer">공식 상품 페이지 확인 ↗</a></div>
+                            <div class="faq-answer"><p>배송 일정과 비용은 상품 및 배송 지역에 따라 달라질 수 있습니다. 공식 상품 안내에는 국내 배송비 5,000원, 제주 및 도서산간 지역 추가 배송비 3,000원의 안내 사례가 있으며, 출고·배송 일정은 상품 상세 페이지에서 주문 전 다시 확인해 주세요.</p></div>
                         </details>
                     </article>
                     <article class="faq-question" data-category="delivery">
                         <details>
                             <summary><span class="faq-q-label">Q</span><span class="faq-question-title">해외 배송도 가능한가요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
-                            <div class="faq-answer"><p>일부 상품 안내에는 일본, 미국, 캐나다 해외 배송 정보가 기재되어 있습니다. 상품별 배송 가능 국가와 배송비, 통관 비용이 다를 수 있으므로 구매 전 고객센터에 확인해 주세요. 해외 배송에 발생하는 관세 및 세금은 수취인 부담으로 안내되어 있습니다.</p><a href="mailto:tscent.tea@gmail.com?subject=%ED%95%B4%EC%99%B8%20%EB%B0%B0%EC%86%A1%20%EB%AC%B8%EC%9D%98">해외 배송 문의 ↗</a></div>
+                            <div class="faq-answer"><p>일부 상품 안내에는 일본, 미국, 캐나다 해외 배송 정보가 기재되어 있습니다. 상품별 배송 가능 국가와 배송비, 통관 비용이 다를 수 있으므로 구매 전 고객센터에 확인해 주세요. 해외 배송에 발생하는 관세 및 세금은 수취인 부담으로 안내되어 있습니다.</p></div>
                         </details>
                     </article>
                     <article class="faq-question" data-category="return">
                         <details>
                             <summary><span class="faq-q-label">Q</span><span class="faq-question-title">교환이나 반품은 언제까지 신청할 수 있나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
-                            <div class="faq-answer"><p>공식 상품 안내에는 상품 수령 후 7일 이내 반품 요청이 가능하다고 기재되어 있습니다. 미사용 상태이며 수령 당시와 동일하게 태그와 원래 포장이 보존되어야 하는 등 조건이 있으므로, 반품 전 이메일로 먼저 문의해 주세요.</p><a href="mailto:tscent.tea@gmail.com?subject=%EA%B5%90%ED%99%98%20%EB%B0%8F%20%EB%B0%98%ED%92%88%20%EB%AC%B8%EC%9D%98">교환·반품 문의 ↗</a></div>
+                            <div class="faq-answer"><p>공식 상품 안내에는 상품 수령 후 7일 이내 반품 요청이 가능하다고 기재되어 있습니다. 미사용 상태이며 수령 당시와 동일하게 태그와 원래 포장이 보존되어야 하는 등 조건이 있으므로, 반품 전 이메일로 먼저 문의해 주세요.</p></div>
                         </details>
                     </article>
                     <article class="faq-question" data-category="return">
                         <details>
                             <summary><span class="faq-q-label">Q</span><span class="faq-question-title">수공예 도자기나 유리 제품도 교환·환불이 가능한가요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
-                            <div class="faq-answer"><p>수공예 제품은 주문 제작 및 한정 제작 특성으로 교환·환불이 제한될 수 있습니다. 수작업 도자기와 유리 제품은 형태, 크기, 색상에 차이가 있을 수 있으므로 상품별 교환·반품 조건을 구매 전에 확인해 주세요.</p><a href="https://tscent-tea.com/collections/all" target="_blank" rel="noopener noreferrer">상품별 안내 확인 ↗</a></div>
+                            <div class="faq-answer"><p>수공예 제품은 주문 제작 및 한정 제작 특성으로 교환·환불이 제한될 수 있습니다. 수작업 도자기와 유리 제품은 형태, 크기, 색상에 차이가 있을 수 있으므로 상품별 교환·반품 조건을 구매 전에 확인해 주세요.</p></div>
                         </details>
                     </article>
                     <article class="faq-question" data-category="return">
                         <details>
                             <summary><span class="faq-q-label">Q</span><span class="faq-question-title">환불은 얼마나 걸리나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
-                            <div class="faq-answer"><p>공식 상품 안내에는 반품 상품 확인 후 환불이 승인되면 10영업일 이내에 기존 결제 수단으로 환불 처리된다고 안내되어 있습니다. 카드사나 은행의 처리 일정에 따라 실제 반영 시점은 달라질 수 있습니다.</p><a href="mailto:tscent.tea@gmail.com?subject=%ED%99%98%EB%B6%88%20%EC%A7%84%ED%96%89%20%EB%AC%B8%EC%9D%98">환불 진행 문의 ↗</a></div>
+                            <div class="faq-answer"><p>공식 상품 안내에는 반품 상품 확인 후 환불이 승인되면 10영업일 이내에 기존 결제 수단으로 환불 처리된다고 안내되어 있습니다. 카드사나 은행의 처리 일정에 따라 실제 반영 시점은 달라질 수 있습니다.</p></div>
                         </details>
                     </article>
                     <article class="faq-question" data-category="product">
                         <details>
                             <summary><span class="faq-q-label">Q</span><span class="faq-question-title">수작업 제품은 사진과 실제 상품이 다를 수 있나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
-                            <div class="faq-answer"><p>수작업으로 제작되는 도자기와 유리 제품은 제작 과정과 재료의 특성에 따라 형태, 크기, 색상, 표면의 표현에 차이가 생길 수 있습니다. 이는 상품마다 고유한 특성일 수 있으므로 상세 설명을 함께 확인해 주세요.</p><a href="https://tscent-tea.com/collections/all" target="_blank" rel="noopener noreferrer">상품 둘러보기 ↗</a></div>
+                            <div class="faq-answer"><p>수작업으로 제작되는 도자기와 유리 제품은 제작 과정과 재료의 특성에 따라 형태, 크기, 색상, 표면의 표현에 차이가 생길 수 있습니다. 이는 상품마다 고유한 특성일 수 있으므로 상세 설명을 함께 확인해 주세요.</p></div>
                         </details>
                     </article>
                     <p class="faq-no-result" id="faq-no-result" hidden>검색 결과가 없습니다. 다른 검색어를 입력하거나 고객센터로 문의해 주세요.</p>
@@ -145,17 +155,13 @@
         <section class="faq-contact">
             <div class="section-inner">
                 <div class="faq-contact-copy">
-                    <span class="section-label">02 / CONTACT US</span>
+                    <span class="section-label">CONTACT US</span>
                     <h2>더 궁금한 점이 있으신가요?</h2>
                     <p>찾으시는 답변이 없다면 티센트 고객센터로 문의해 주세요.<br>문의 내용을 확인한 뒤 안내해 드립니다.</p>
                 </div>
                 <div class="faq-contact-methods">
-                    <a class="faq-contact-card" href="tel:02-6053-1570">
-                        <span class="faq-contact-label">PHONE</span><strong>02-6053-1570</strong><span>전화 문의 ↗</span>
-                    </a>
-                    <a class="faq-contact-card" href="mailto:tscent.tea@gmail.com">
-                        <span class="faq-contact-label">E-MAIL</span><strong>tscent.tea@gmail.com</strong><span>이메일 문의 ↗</span>
-                    </a>
+                    <span class="faq-contact-label">PHONE</span><strong>02-6053-1570</strong>
+                    <span class="faq-contact-label">E-MAIL</span><strong>tscent.tea@gmail.com</strong>
                 </div>
             </div>
         </section>

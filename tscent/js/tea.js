@@ -41,15 +41,15 @@ menuPanel?.querySelectorAll("a").forEach(link => {
     link.addEventListener("click", () => toggleMenu(false));
 });
 
-document.querySelectorAll(".tea-buy-button").forEach(button => {
-    button.addEventListener("click", () => {
-        const productName = button.dataset.product;
-        if (purchaseNotice) {
-            purchaseNotice.textContent = productName + " 상품의 상세·구매 페이지는 내부 페이지 제작 후 연결할 예정입니다.";
-            purchaseNotice.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        }
-    });
-});
+// document.querySelectorAll(".tea-buy-button").forEach(button => {
+//     button.addEventListener("click", () => {
+//         const productName = button.dataset.product;
+//         if (purchaseNotice) {
+//             purchaseNotice.textContent = productName + " 상품의 상세·구매 페이지는 내부 페이지 제작 후 연결할 예정입니다.";
+//             purchaseNotice.scrollIntoView({ behavior: "smooth", block: "nearest" });
+//         }
+//     });
+// });
 
 // document.querySelectorAll(".tea-series-tabs a").forEach(tab => {
 //     tab.addEventListener("click", () => {

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="대만 아리산 탄배오룡의 산뜻한 꽃향과 깊은 과일 향, 숯 배화의 고소한 풍미를 만나보세요.">
+    <title>대만 아리산 탄배오룡 | TSCENT</title>
+    <link rel="stylesheet" href="../css/default.css">
+    <link rel="stylesheet" href="../npm/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="../font/css/pretendardvariable.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/product-detail.css">
+    <script src="../npm/swiper/swiper-bundle.min.js"></script>
+    <script src="js/product-detail.js" defer></script>
+</head>
+<body>
+<div id="wrap">
+    <header>
+        <div>
+            <a href="index.html" aria-label="티센트 메인으로 이동"><img src="img/logo.svg" alt="티센트 로고"></a>
+            <ul class="main-menu"><li>차·도구</li><ul class="sub-menu">
+                <li><a href="tea.html">잎차</a></li><li><a href="teaware.html">다도구</a></li><li><a href="gift.html">선물세트</a></li>
+            </ul></ul>
+            <ul class="main-menu"><li>문화·이해</li><ul class="sub-menu">
+                <li><a href="tea-course.html">티코스</a></li><li><a href="exhibition.html">전시</a></li><li><a href="experience.html">체험</a></li><li><a href="class.html">강의</a></li>
+            </ul></ul>
+            <ul class="main-menu"><li>About</li><ul class="sub-menu"><li><a href="about.html">회사 정보</a></li><li><a href="inquiry.html">고객문의</a></li></ul></ul>
+            <ul class="main-menu"><li>Notice</li><ul class="sub-menu"><li><a href="notice.html">공지사항</a></li><li><a href="journal.html">Journal</a></li></ul></ul>
+        </div>
+        <div>
+            <button id="searchPanel" type="button" aria-expanded="false" aria-controls="search">검색</button>
+            <span><a href="login.html">로그인</a></span>
+            <span><a href="signup.html">회원가입</a></span>
+            <a href="#product-options" class="product-cart-shortcut">장바구니</a>
+            <img src="img/icon-menu.svg" alt="메뉴 아이콘" id="menuIcon">
+        </div>
+        <div id="search" style="display:none;">
+            <form action="#" role="search"><div>
+                <label class="sr-only" for="product-search">검색어</label>
+                <input type="search" placeholder="검색어를 입력해주세요." name="search" id="product-search">
+                <button type="button" id="closeSearch">닫기</button>
+                <div><span>관심 키워드</span><span><a href="tea.html#hyangsan">아리산</a></span><span><a href="tea.html#hyangyu">월광백</a></span><span><a href="tea.html#hyangjeok">보이차</a></span></div>
+            </div></form>
+        </div>
+    </header>
+
+    <main class="product-detail-page">
+        <section class="product-main">
+            <div class="product-inner">
+                <nav class="product-breadcrumb" aria-label="브레드크럼">
+                    <a href="index.html">Home</a><span>/</span><a href="tea.html">잎차</a><span>/</span><a href="tea.html#hyangsan">향산</a><span>/</span><span aria-current="page">대만 아리산 탄배오룡</span>
+                </nav>
+
+                <div class="product-layout">
+                    <div class="product-gallery">
+                        <div class="swiper product-main-swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide"><div class="product-image-placeholder"><span>PRODUCT IMAGE 01</span><small>대표 상품 이미지</small></div></div>
+                                <div class="swiper-slide"><div class="product-image-placeholder"><span>PRODUCT IMAGE 02</span><small>찻잎 및 건엽 이미지</small></div></div>
+                                <div class="swiper-slide"><div class="product-image-placeholder"><span>PRODUCT IMAGE 03</span><small>차를 우리는 이미지</small></div></div>
+                                <div class="swiper-slide"><div class="product-image-placeholder"><span>PRODUCT IMAGE 04</span><small>패키지 이미지</small></div></div>
+                            </div>
+                            <div class="swiper-button-prev" aria-label="이전 이미지"></div>
+                            <div class="swiper-button-next" aria-label="다음 이미지"></div>
+                        </div>
+                        <div class="swiper product-thumb-swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide"><div class="product-thumb-placeholder">IMAGE 01</div></div>
+                                <div class="swiper-slide"><div class="product-thumb-placeholder">IMAGE 02</div></div>
+                                <div class="swiper-slide"><div class="product-thumb-placeholder">IMAGE 03</div></div>
+                                <div class="swiper-slide"><div class="product-thumb-placeholder">IMAGE 04</div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-summary">
+                        <span class="product-series">香山 · 향산</span>
+                        <h1>대만 아리산 탄배오룡</h1>
+                        <p class="product-hanja">阿里山炭焙烏龍</p>
+                        <p class="product-price" id="productPrice">₩37,000</p>
+                        <p class="product-intro">대만 가의현 아리산의 높은 산지에서 자란 찻잎을 전통 숯 배화 방식으로 천천히 로스팅했습니다. 꽃향이 감도는 짙은 과일 향과 단맛, 고소한 풍미가 조화롭게 이어집니다.</p>
+
+                        <div class="product-option-group" id="product-options">
+                            <fieldset class="product-option">
+                                <legend>중량 <span>필수 선택</span></legend>
+                                <div class="option-buttons">
+                                    <label><input type="radio" name="weight" value="15g" checked><span>15g</span></label>
+                                    <label><input type="radio" name="weight" value="50g"><span>50g</span></label>
+                                </div>
+                                <p class="option-description" id="weightDescription">15g · 파우치, 차 설명이 기재된 종이 포장지</p>
+                            </fieldset>
+
+                            <fieldset class="product-option">
+                                <legend>포장 <span>필수 선택</span></legend>
+                                <div class="option-buttons option-buttons-column">
+                                    <label><input type="radio" name="packaging" value="tea" data-price="37000" checked><span>차 <b>₩37,000</b></span></label>
+                                    <label><input type="radio" name="packaging" value="bag" data-price="38000"><span>차 + 쇼핑백 <b>₩38,000</b></span></label>
+                                </div>
+                            </fieldset>
+
+                            <div class="product-quantity">
+                                <label for="productQuantity">수량</label>
+                                <div class="quantity-control">
+                                    <button type="button" id="quantityMinus" aria-label="수량 감소">−</button>
+                                    <input type="number" id="productQuantity" value="1" min="1" max="10" inputmode="numeric">
+                                    <button type="button" id="quantityPlus" aria-label="수량 증가">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-total">
+                            <span>상품 금액</span>
+                            <strong id="productTotal">₩37,000</strong>
+                        </div>
+                        <button class="add-to-cart-button" id="addToCart" type="button">장바구니 담기</button>
+                        <p class="cart-feedback" id="cartFeedback" role="status" aria-live="polite"></p>
+                        <p class="product-delivery-note">국내 배송비 5,000원 · 우체국 택배</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-story">
+            <div class="product-inner">
+                <div class="product-story-heading">
+                    <span class="section-label">01 / ABOUT THE TEA</span>
+                    <h2>산의 향기를 담은<br>깊고 부드러운 한 잔</h2>
+                </div>
+                <div class="product-story-copy">
+                    <p>향산은 산의 향기를 담은 차 시리즈입니다. 해발 1,600m 이상의 맑고 서늘한 환경에서 천천히 자라난 찻잎은 자연이 빚어낸 고유의 향을 품고 있습니다.</p>
+                    <p>대만 아리산 탄배오룡은 짙은 운무와 큰 일교차 속에서 성장한 찻잎을 숯을 사용하는 전통 배화 방식으로 은은하고 밀도 있게 로스팅한 차입니다. 단맛과 고소한 풍미가 어우러지고, 꽃향이 감도는 짙은 과일 향과 부드럽고 달콤한 여운이 이어집니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-brewing">
+            <div class="product-inner">
+                <div class="product-section-heading">
+                    <span class="section-label">02 / BREWING GUIDE</span>
+                    <h2>차 우리는 방법</h2>
+                    <p>함께 마시는 사람과 도구에 따라 다양한 방식으로 즐겨보세요.</p>
+                </div>
+                <div class="brewing-grid">
+                    <article class="brewing-item">
+                        <div class="brewing-image-placeholder"><span>BREWING IMAGE 01</span></div>
+                        <div class="brewing-copy">
+                            <span>01 · FOR 1–2 PEOPLE</span>
+                            <h3>1~2인이 소소하게 즐길 때</h3>
+                            <ol><li>찻잎 3g을 담아주세요.</li><li>95°C의 물 120ml를 부어주세요.</li><li>1분 동안 차를 우려주세요.</li><li>3~5회 더 우려 변화하는 향과 맛을 느껴보세요.</li></ol>
+                        </div>
+                    </article>
+                    <article class="brewing-item">
+                        <div class="brewing-image-placeholder"><span>BREWING IMAGE 02</span></div>
+                        <div class="brewing-copy">
+                            <span>02 · FOR 4+ PEOPLE</span>
+                            <h3>4인 이상 여럿이 즐길 때</h3>
+                            <ol><li>찻잎 6g~8g을 담아주세요.</li><li>95°C의 물 600~700ml를 부어주세요.</li><li>5~6분 동안 우려낸 차를 함께 나누어 즐기세요.</li></ol>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-information">
+            <div class="product-inner">
+                <div class="product-section-heading">
+                    <span class="section-label">03 / PRODUCT INFORMATION</span>
+                    <h2>상품 정보</h2>
+                </div>
+                <dl class="product-info-table">
+                    <div><dt>제품명</dt><dd>대만 아리산 탄배오룡</dd></div>
+                    <div><dt>식품유형</dt><dd>침출차</dd></div>
+                    <div><dt>내용량</dt><dd>15g, 50g</dd></div>
+                    <div><dt>구성</dt><dd>15g: 파우치, 차 설명이 기재된 종이 포장지<br>50g: 종이상자, 파우치, 차 설명 리플릿, 오감명상 리플릿</dd></div>
+                    <div><dt>원재료명 및 함량</dt><dd>찻잎 100%(대만)</dd></div>
+                    <div><dt>소비기한</dt><dd>2032년 5월 10일</dd></div>
+                    <div><dt>수입소분판매원</dt><dd>티하우스하다 · 서울특별시 강남구 선릉로146길 54, 1층</dd></div>
+                    <div><dt>제조원</dt><dd>SHUN JEN TEA CO., LTD.</dd></div>
+                    <div><dt>보관방법</dt><dd>직사광선을 피하고 건냉한 곳에 실온 보관</dd></div>
+                </dl>
+                <p class="product-info-note">상품 정보는 참고한 공식 상품 페이지의 공개 내용을 바탕으로 작성했습니다. 구매 전 최신 상품 안내를 확인해 주세요.</p>
+            </div>
+        </section>
+
+        <section class="product-policies">
+            <div class="product-inner">
+                <details class="policy-item">
+                    <summary>배송 안내 <span>+</span></summary>
+                    <div><p>국내 배송 업체는 우체국 택배이며 기본 배송비는 5,000원입니다. 산간벽지 및 도서지방은 추가 배송비가 발생할 수 있습니다. 출고 및 배송 일정은 주문 상황과 배송지에 따라 달라질 수 있습니다.</p><p>정확한 배송 일정은 티센트 고객센터 02-6053-1570으로 문의해 주세요.</p></div>
+                </details>
+                <details class="policy-item">
+                    <summary>교환 및 반품 안내 <span>+</span></summary>
+                    <div><p>공식 안내에 따르면 상품 수령 후 7일 이내 반품을 요청할 수 있으며, 상품은 수령 당시와 동일한 상태여야 합니다. 반품 전 고객센터 또는 이메일(tscent.tea@gmail.com)로 먼저 문의해 주세요.</p><p>개봉·사용 여부 및 상품 상태에 따라 교환·반품이 제한될 수 있으므로 구매 전 공식 정책을 확인해 주세요.</p></div>
+                </details>
+            </div>
+        </section>
+
+        <section class="product-related">
+            <div class="product-inner">
+                <div class="product-section-heading">
+                    <span class="section-label">04 / YOU MAY ALSO LIKE</span>
+                    <h2>함께 살펴보세요</h2>
+                </div>
+                <a href="tea.html#hyangsan" class="related-product-link">향산의 다른 차 만나보기 <span>↗</span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand"><img src="img/logo.svg" alt="티센트"><p>차 한 잔에 깃든 일상의 여백.</p></div>
+                <address class="footer-contact"><p>회사 티하우스 하다 睱茶</p><p>서울특별시 강남구 선릉로146길 54, 1층</p><p><a href="tel:0260531570">02-6053-1570</a> · <a href="mailto:tscent.tea@gmail.com">tscent.tea@gmail.com</a></p></address>
+                <nav class="footer-nav" aria-label="티센트 주요 정보"><ul><li><a href="about.html">About</a></li><li><a href="notice.html">공지사항</a></li><li><a href="#">이용약관</a></li></ul></nav>
+                <nav class="footer-nav" aria-label="티센트 기타 정보"><ul><li><a href="journal.html">Journal</a></li><li><a href="inquiry.html">고객문의</a></li><li><a href="#">개인정보처리방침</a></li></ul></nav>
+            </div>
+            <div class="footer-line" aria-hidden="true"></div>
+            <p class="copyright">© 2025 tscent. UI prototype. | 이 사이트는 개인 포트폴리오 용도로 제작되었습니다.</p>
+        </div>
+    </footer>
+</div>
+<script src="js/menu.js"></script>
+</body>
+</html>

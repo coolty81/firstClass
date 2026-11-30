@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="티센트 회원가입 화면입니다.">
+    <title>회원가입 | TSCENT</title>
+    <link rel="stylesheet" href="../css/default.css">
+    <link rel="stylesheet" href="../font/css/pretendardvariable.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/signup.css">
+    <script src="js/signup.js" defer></script>
+</head>
+<body class="signup-body">
+    <main class="signup-page">
+        <a class="signup-logo" href="index.html" aria-label="티센트 메인으로 이동">
+            <img src="img/logo.svg" alt="TSCENT 티센트">
+        </a>
+
+        <section class="signup-panel" aria-labelledby="signup-title">
+            <div class="signup-heading">
+                <span class="section-label">JOIN TSCENT</span>
+                <h1 id="signup-title">회원가입</h1>
+                <p>티센트와 함께 차분한 일상을 시작해 보세요.</p>
+            </div>
+
+            <form class="signup-form" id="signupForm" novalidate>
+                <div class="signup-field">
+                    <label for="signupId">아이디</label>
+                    <div class="signup-id-row">
+                        <input type="text" id="signupId" name="username" placeholder="아이디를 입력해 주세요." autocomplete="username" aria-describedby="idHelp idError" required>
+                        <button class="duplicate-check" type="button" id="duplicateCheck">중복 확인</button>
+                    </div>
+                    <span class="field-help" id="idHelp">아이디 입력 후 중복 확인을 눌러 주세요.</span>
+                    <span class="field-error" id="idError"></span>
+                </div>
+
+                <div class="signup-field">
+                    <label for="signupPassword">비밀번호</label>
+                    <input type="password" id="signupPassword" name="password" placeholder="비밀번호를 입력해 주세요." autocomplete="new-password" aria-describedby="passwordHelp passwordError" required>
+                    <span class="field-help" id="passwordHelp">다른 사람이 쉽게 추측할 수 없는 비밀번호를 사용해 주세요.</span>
+                    <span class="field-error" id="passwordError"></span>
+                </div>
+
+                <div class="signup-field">
+                    <label for="signupPasswordConfirm">비밀번호 재입력</label>
+                    <input type="password" id="signupPasswordConfirm" name="passwordConfirm" placeholder="비밀번호를 다시 입력해 주세요." autocomplete="new-password" aria-describedby="confirmError" required>
+                    <span class="field-error" id="confirmError"></span>
+                </div>
+
+                <button class="signup-submit" type="submit">가입하기</button>
+                <p class="signup-feedback" id="signupFeedback" role="status" aria-live="polite"></p>
+            </form>
+
+            <p class="signup-login-link">이미 회원이신가요? <a href="login.html">로그인</a></p>
+        </section>
+
+        <a class="signup-home-link" href="index.html">티센트 메인으로 돌아가기 <span aria-hidden="true">↗</span></a>
+        <p class="signup-footnote">TSCENT · 차 한 잔에 깃든 일상의 여백</p>
+    </main>
+</body>
+</html>

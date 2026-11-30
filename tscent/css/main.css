@@ -107,7 +107,7 @@ header .main-menu, #mobile-menu .main-menu {
 .cart {
     position: fixed;
     right: 0;
-    width: 30vw;
+    width: 85vw;
     height: 100vh;
     background-color: var(--color-white);
     top: 0;

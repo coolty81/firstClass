@@ -7,7 +7,7 @@
 .product-layout { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(390px,.9fr); align-items:start; gap:72px; }
 .product-gallery { min-width:0; }
 .product-main-swiper { width:100%; overflow:hidden; background:var(--surface-subtle); }
-.product-image-placeholder { display:flex; min-height:600px; aspect-ratio:1 / 1; flex-direction:column; align-items:center; justify-content:center; gap:12px; padding:24px; background:var(--surface-subtle); color:var(--text-secondary); text-align:center; }
+.product-image-placeholder { display:flex; min-height:600px; aspect-ratio:1 / 1; flex-direction:column; align-items:center; justify-content:center; gap:12px; background:var(--surface-subtle); color:var(--text-secondary); text-align:center; }
 .product-image-placeholder span, .brewing-image-placeholder span { font-size:.8rem; letter-spacing:.09em; }
 .product-image-placeholder small { font-size:.9rem; }
 .product-main-swiper .swiper-button-prev, .product-main-swiper .swiper-button-next { width:42px; height:42px; border:1px solid var(--border-default); border-radius:50%; background:var(--surface-default); color:var(--text-primary); }

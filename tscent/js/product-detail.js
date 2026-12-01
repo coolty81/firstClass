@@ -218,3 +218,4 @@ product_intro.innerText = products[productNo].description;
 product_series.innerText = products[productNo].series;
 product_image.classList.remove('sr-only');
 product_image.src = "img/tea_image/"+products[productNo].img;
+document.title = products[productNo].name+" | TSCENT";

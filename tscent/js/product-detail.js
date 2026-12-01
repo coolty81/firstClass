@@ -34,7 +34,7 @@ new Swiper('.product-main-swiper', {
     thumbs: { swiper: thumbSwiper }
 });
 
-const quantityInput = document.querySelector('#productQuantity');
+/* const quantityInput = document.querySelector('#productQuantity');
 const priceOutput = document.querySelector('#productPrice');
 const totalOutput = document.querySelector('#productTotal');
 const weightDescription = document.querySelector('#weightDescription');
@@ -79,7 +79,7 @@ document.querySelector('#addToCart')?.addEventListener('click', () => {
     cartFeedback.textContent = weight + ' / ' + packaging + ' / ' + quantity + '개 선택했어요. 장바구니 연동은 실제 쇼핑몰 기능 연결 후 사용할 수 있습니다.';
 });
 
-updateProductTotal();
+updateProductTotal(); */
 
 const products = {
     1: {

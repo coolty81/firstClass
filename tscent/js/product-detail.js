@@ -216,4 +216,4 @@ product_hanja.innerText = products[productNo].hanja_name;
 product_price.innerText = formattedPrice(Number(products[productNo].price));
 product_intro.innerText = products[productNo].description;
 product_series.innerText = products[productNo].series;
-product_image.src = products[productNo].img;
+product_image.src = "img/tea_image/"+products[productNo].img;
